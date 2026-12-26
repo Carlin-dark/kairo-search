@@ -1,1 +1,3 @@
-# kairo-search
+# Backend de busca Kairo
+Publique esta pasta como projeto Vercel (Node). Crie uma chave em https://api-dashboard.search.brave.com/. Defina BRAVE_API_KEY nas variáveis de ambiente do projeto. Defina ALLOWED_ORIGINS como lista separada por vírgulas dos endereços do frontend (por exemplo https://kairo.example.com). O Preview file:// pode enviar Origin: null; permitir null serve apenas para testes, não protege o endpoint. Configure SYSTEM_CONFIG.searchAPI = 'https://SEU-PROJETO.vercel.app/api/search'.
+A API pode exigir plano/créditos. Configure limites de gasto e rate limiting/autenticação antes de distribuir publicamente; CORS não é autenticação. Sem endpoint o Kairo usa atalhos e Wikipédia, não busca web geral. A chave nunca deve estar no HTML ou GitHub.
